@@ -7,7 +7,7 @@ Welcome to the uKA wiki!
 - Twitterトレンドを予測
 - 予測したトレンドワードのランキング順位に応じてポイント付与
 - 毎時トレンドを取得しポイント計算
-- Twitter Auth
+- Twitter OAuth
 - ユーザーポイントランキング
 - 予測結果通知をGmailへ送信
 - 獲得ポイントをTwitter共有
@@ -15,7 +15,7 @@ Welcome to the uKA wiki!
 # 技術要素
 - サーバサイド: Spring Boot
 - フロントエンド: Vuetify
-- アカウント: Twitter Auth
+- アカウント: Twitter OAuth
 - トレンド取得: Twitter API
 
 # 設計
