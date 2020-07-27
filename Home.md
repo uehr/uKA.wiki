@@ -1,7 +1,7 @@
 Welcome to the uKA wiki!
 
 # キャッチコピー
-### Twitterトレンド予測ゲーム
+### Twitterトレンド予測ゲーム | uKA
 
 # コンセプト
 - Twitterトレンドを予測
@@ -16,7 +16,7 @@ Welcome to the uKA wiki!
 - サーバサイド: Spring Boot
 - フロントエンド: Vuetify
 - アカウント: Twitter Auth
-- トレンド取得:Twitter API
+- トレンド取得: Twitter API
 
 # 設計
 - [ワイヤフレーム](https://xd.adobe.com/view/2c9ba013-534e-475c-a1f4-080d7929a6ae-79c8)
