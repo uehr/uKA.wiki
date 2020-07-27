@@ -19,7 +19,7 @@ Welcome to the uKA wiki!
 - トレンド取得:Twitter API
 
 # 設計
-- [[ワイヤフレーム]]
+- [ワイヤフレーム](https://xd.adobe.com/view/2c9ba013-534e-475c-a1f4-080d7929a6ae-79c8)
 - [[API仕様]]
 - [[DB設計]]
 
