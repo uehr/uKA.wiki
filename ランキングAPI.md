@@ -1,20 +1,20 @@
-## `GET /api/v1/ranking`
+# `GET /api/v1/ranking`
 
-#### 概要
+## 概要
 ユーザPtランキング
 
-#### Request Header
+## Request Header
 ~~~
 Authorization: Bearer {{access_token}}
 ~~~
 
-#### Request Body
+## Request Body
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |start|int|○|取得開始位置||
 |limit|int|○|取得数リミット||
 
-#### Response
+## Response
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |ranking|array|○|[ユーザオブジェクト](ユーザオブジェクト定義)リスト|昇順|
