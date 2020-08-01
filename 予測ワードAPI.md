@@ -16,7 +16,7 @@ Authorization: Bearer {{access_token}}
 
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
-|predict_words|array<string>|○|予測ワード||
+|predict_words|array(string)|○|予測ワード||
 
 ~~~
 {
@@ -43,7 +43,7 @@ Authorization: Bearer {{access_token}}
 ## Request Body
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
-|predict_words|array<string>|○|予測ワード||
+|predict_words|array(string)|○|予測ワード||
 
 ## Response
 ステータスコード: `204`
