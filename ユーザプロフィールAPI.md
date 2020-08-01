@@ -1,10 +1,7 @@
+## `GET /api/v1/users/?id={user_id}`
+
 ## 概要
 ユーザプロフィール取得API
-
-## エンドポイント
-~~~
-/api/v1/users/?id={user_id}
-~~~
 
 ## Request: GET
 #### Request Header
