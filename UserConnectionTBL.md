@@ -1,3 +1,5 @@
+spring-socialプラグイン用TBL
+
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |userId|varchar(255)|○|ユーザID|PK|
@@ -11,5 +13,3 @@
 |secret|varchar(255)|✖︎|シークレットトークン||
 |refreshToken|varchar(255)|✖︎|リフレッシュトークン||
 |expireTime|bigint|✖︎|失効時間||
-
-spring-socialプラグイン用TBL
