@@ -1,16 +1,48 @@
 ## 概要
 ポイント獲得履歴取得
 
-## エンドポイント
+## Request
+ログインユーザの履歴を取得
 ~~~
-/api/v1/point_log
+GET /api/v1/point_log
 ~~~
 
-## Request: GET
 #### Request Header
 ~~~
 Authorization: Bearer {{access_token}}
 ~~~
+
+#### Request Body
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|start|int|○|取得開始位置||
+|limit|int|○|取得数リミット||
+
+#### Response
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|point_log|array|○|[ポイント履歴オブジェクト](ポイント履歴オブジェクト定義)リスト|日付降順|
+
+~~~
+{
+  point_log: [
+    {ポイント履歴オブジェクト},
+    {ポイント履歴オブジェクト},
+    {ポイント履歴オブジェクト},
+    {ポイント履歴オブジェクト},
+    {ポイント履歴オブジェクト}
+  ]
+}
+~~~
+
+## Request
+任意のユーザの履歴を取得
+~~~
+GET /api/v1/point_log?user_id={user_id}
+~~~
+
+#### Request Header
+要求なし
 
 #### Request Body
 |キー|型|必須|概要|メモ|
