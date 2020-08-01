@@ -2,12 +2,12 @@
 ユーザPtランキング
 
 ## Request: GET
-#### Header
+#### Request Header
 ~~~
 Authorization: Bearer {{access_token}}
 ~~~
 
-#### Body
+#### Request Body
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |start|int|○|取得開始位置||
