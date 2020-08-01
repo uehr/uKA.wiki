@@ -3,10 +3,8 @@
 ## 概要
 ユーザPtランキング
 
-## Request Header
-~~~
-Authorization: Bearer {{access_token}}
-~~~
+## Require Auth
+○
 
 ## Request Body
 |キー|型|必須|概要|メモ|
