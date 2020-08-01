@@ -1,4 +1,4 @@
 - [[User]]
-- [[PointLog]]
+- [[HitLog]]
 - [[Trend]]
 - [[PredictWord]]
