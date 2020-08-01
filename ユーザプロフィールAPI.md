@@ -1,15 +1,15 @@
-## `GET /api/v1/users/?id={user_id}`
+# `GET /api/v1/users/?id={user_id}`
 
-#### 概要
+## 概要
 ユーザプロフィール取得API
 
-#### Request Header
+## Request Header
 要求なし
 
-#### Request Body
+## Request Body
 要求なし
 
-#### Response
+## Response
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |user|object|○|[ユーザオブジェクト](ユーザオブジェクト定義)||
