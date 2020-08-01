@@ -36,7 +36,7 @@ Authorization: Bearer {{access_token}}
 # `GET /api/v1/point_log?user_id={user_id}`
 
 ## 概要
-任意のユーザの履歴を取得
+任意のユーザのポイント獲得履歴を取得
 
 ## Request Header
 要求なし
