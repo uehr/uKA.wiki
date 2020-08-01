@@ -1,9 +1,8 @@
 ## `GET /api/v1/users/?id={user_id}`
 
-## 概要
+#### 概要
 ユーザプロフィール取得API
 
-## Request: GET
 #### Request Header
 要求なし
 
