@@ -3,10 +3,8 @@
 ## 概要
 設定中のトレンド予測ワードを取得
 
-## Request Header
-~~~
-Authorization: Bearer {{access_token}}
-~~~
+## Require Auth
+要求
 
 ## Request Body
 要求なし
@@ -42,10 +40,8 @@ Authorization: Bearer {{access_token}}
 ## 概要
 トレンド予測ワードを設定
 
-## Request Header
-~~~
-Authorization: Bearer {{access_token}}
-~~~
+## Require Auth
+要求
 
 ## Request Body
 |キー|型|必須|概要|メモ|
