@@ -1,9 +1,9 @@
 ## 概要
 Twitterトレンド取得API
 
-## request: GET
+## Request: GET
 
-#### response: JSON
+#### Response
 
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
