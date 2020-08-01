@@ -2,6 +2,9 @@
 Twitterトレンド取得API
 
 ## エンドポイント
+~~~
+/api/v1/torends
+~~~
 
 ## Request: GET
 
