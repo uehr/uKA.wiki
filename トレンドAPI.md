@@ -1,6 +1,8 @@
 ## 概要
 Twitterトレンド取得API
 
+## エンドポイント
+
 ## Request: GET
 
 #### Response
