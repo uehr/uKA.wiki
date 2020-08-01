@@ -1,4 +1,3 @@
-- [[User]]
 - [[HitLog]]
 - [[Trend]]
 - [[PredictWord]]
