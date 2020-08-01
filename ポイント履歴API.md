@@ -15,6 +15,8 @@ Authorization: Bearer {{access_token}}
 |limit|int|○|取得数リミット||
 
 ## Response
+ステータスコード： `202`
+
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |point_log|array|○|[ポイント履歴オブジェクト](ポイント履歴オブジェクト定義)リスト|日付降順|
@@ -48,6 +50,8 @@ Authorization: Bearer {{access_token}}
 |limit|int|○|取得数リミット||
 
 ## Response
+ステータスコード： `202`
+
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |point_log|array|○|[ポイント履歴オブジェクト](ポイント履歴オブジェクト定義)リスト|日付降順|
