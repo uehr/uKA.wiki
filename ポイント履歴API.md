@@ -1,11 +1,7 @@
-# 概要
-ポイント獲得履歴取得
+## `GET /api/v1/point_log`
 
-# Request
-~~~
-GET /api/v1/point_log
-~~~
-ログインユーザの履歴を取得
+#### 概要
+ログインユーザのポイント獲得履歴を取得
 
 #### Request Header
 ~~~
@@ -35,10 +31,11 @@ Authorization: Bearer {{access_token}}
 }
 ~~~
 
-# Request
-~~~
-GET /api/v1/point_log?user_id={user_id}
-~~~
+***
+
+## `GET /api/v1/point_log?user_id={user_id}`
+
+#### 概要
 任意のユーザの履歴を取得
 
 #### Request Header
