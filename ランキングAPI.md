@@ -1,6 +1,11 @@
 ## 概要
 ユーザPtランキング
 
+## エンドポイント
+~~~
+/api/v1/torends
+~~~
+
 ## Request: GET
 #### Request Header
 ~~~
