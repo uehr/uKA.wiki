@@ -1,0 +1,47 @@
+# `GET /api/v1/predict_words`
+
+## 概要
+設定中のトレンド予測ワードを取得
+
+## Request Header
+~~~
+Authorization: Bearer {{access_token}}
+~~~
+
+## Request Body
+要求なし
+
+## Response
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|predict_words|array<string>|○|予測ワード||
+
+~~~
+{
+  predict_words: [
+    "word1",
+    "word2",
+    "word3"
+  ]
+}
+~~~
+
+***
+
+# `POST /api/v1/predict_words`
+
+## 概要
+トレンド予測ワードを設定
+
+## Request Header
+~~~
+Authorization: Bearer {{access_token}}
+~~~
+
+## Request Body
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|predict_words|array<string>|○|予測ワード||
+
+## Response
+ステータスコード: `204`
