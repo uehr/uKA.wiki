@@ -33,21 +33,21 @@ Authorization: Bearer {{access_token}}
 
 ***
 
-## `GET /api/v1/point_log?user_id={user_id}`
+# `GET /api/v1/point_log?user_id={user_id}`
 
-#### 概要
+## 概要
 任意のユーザの履歴を取得
 
-#### Request Header
+## Request Header
 要求なし
 
-#### Request Body
+## Request Body
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |start|int|○|取得開始位置||
 |limit|int|○|取得数リミット||
 
-#### Response
+## Response
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |point_log|array|○|[ポイント履歴オブジェクト](ポイント履歴オブジェクト定義)リスト|日付降順|
