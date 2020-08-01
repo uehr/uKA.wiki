@@ -1,4 +1,4 @@
 - [[UserConnectionTBL]]
 - [[HitLogTBL]]
 - [[TrendTBL]]
-- [[PredictTBL]]
+- [[PredictWordTBL]]
