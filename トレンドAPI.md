@@ -1,12 +1,8 @@
-## 概要
+## `GET/api/v1/torends`
+
+#### 概要
 Twitterトレンド取得API
 
-## エンドポイント
-~~~
-/api/v1/torends
-~~~
-
-## Request: GET
 #### Request Header
 要求なし
 
