@@ -11,7 +11,7 @@ Authorization: Bearer {{access_token}}
 ## Request Body
 要求なし
 
-## Response
+## Response: 成功
 ステータスコード：`200`
 
 |キー|型|必須|概要|メモ|
@@ -27,6 +27,13 @@ Authorization: Bearer {{access_token}}
   ]
 }
 ~~~
+
+## Response 失敗
+ステータスコード：`200以外`
+
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|error_code|int|○|[エラーコード](エラーコード定義)|`001`|
 
 ***
 
@@ -47,3 +54,10 @@ Authorization: Bearer {{access_token}}
 
 ## Response
 ステータスコード: `204`
+
+## Response 失敗
+ステータスコード：`200以外`
+
+|キー|型|必須|概要|メモ|
+|---|---|---|---|---|
+|error_code|int|○|[エラーコード](エラーコード定義)|`001`, `003`|
