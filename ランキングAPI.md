@@ -15,6 +15,8 @@ Authorization: Bearer {{access_token}}
 |limit|int|○|取得数リミット||
 
 ## Response
+ステータスコード： `200`
+
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |ranking|array|○|[ユーザオブジェクト](ユーザオブジェクト定義)リスト|昇順|
