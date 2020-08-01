@@ -4,7 +4,7 @@
 設定中のトレンド予測ワードを取得
 
 ## Require Auth
-要求
+○
 
 ## Request Body
 要求なし
@@ -41,7 +41,7 @@
 トレンド予測ワードを設定
 
 ## Require Auth
-要求
+○
 
 ## Request Body
 |キー|型|必須|概要|メモ|
