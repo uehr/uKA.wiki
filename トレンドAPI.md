@@ -1,15 +1,15 @@
-## `GET/api/v1/torends`
+# `GET/api/v1/torends`
 
-#### 概要
+## 概要
 Twitterトレンド取得API
 
-#### Request Header
+## Request Header
 要求なし
 
-#### Request Body
+## Request Body
 要求なし
 
-#### Response
+## Response
 
 ステータスコード：　`200`
 
