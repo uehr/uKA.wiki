@@ -3,7 +3,7 @@
 
 ## エンドポイント
 ~~~
-/api/v1/torends
+/api/v1/ranking
 ~~~
 
 ## Request: GET
