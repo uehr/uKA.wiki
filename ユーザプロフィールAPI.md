@@ -3,8 +3,8 @@
 ## 概要
 ユーザプロフィール取得API
 
-## Request Header
-要求なし
+## Require Auth
+✖︎
 
 ## Request Body
 要求なし
