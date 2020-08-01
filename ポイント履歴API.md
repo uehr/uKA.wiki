@@ -3,7 +3,7 @@
 
 ## エンドポイント
 ~~~
-/api/v1/point_logs
+/api/v1/point_log
 ~~~
 
 ## Request: GET
