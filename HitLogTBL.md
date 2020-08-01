@@ -3,7 +3,7 @@
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |id|int|○|ヒットログID|PK|
-|userId|varchar(255)|○|ユーザID|FK (from:[[UserConnectionTBL]])|
+|userId|varchar(255)|○|ユーザID|FK ([[UserConnectionTBL]])|
 |rank|int|○|ヒット時のトレンド順位||
 |word|varchar(280)|○|ヒットした予測ワード||
 |createdAt|datetime|○|作成日時||
