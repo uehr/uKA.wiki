@@ -15,7 +15,7 @@ Authorization: Bearer {{access_token}}
 |limit|int|○|取得数リミット||
 
 ## Response
-ステータスコード： `202`
+ステータスコード： `200`
 
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
