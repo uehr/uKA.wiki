@@ -1,12 +1,8 @@
-## 概要
+## `GET /api/v1/ranking`
+
+#### 概要
 ユーザPtランキング
 
-## エンドポイント
-~~~
-/api/v1/ranking
-~~~
-
-## Request: GET
 #### Request Header
 ~~~
 Authorization: Bearer {{access_token}}
