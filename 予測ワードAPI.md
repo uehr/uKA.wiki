@@ -12,6 +12,8 @@ Authorization: Bearer {{access_token}}
 要求なし
 
 ## Response
+ステータスコード：`200`
+
 |キー|型|必須|概要|メモ|
 |---|---|---|---|---|
 |predict_words|array<string>|○|予測ワード||
