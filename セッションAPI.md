@@ -28,7 +28,7 @@
 # `DELETE /api/v1/session`
 
 #### 概要
-セッション取得
+ログアウト（セッション破棄）
 
 #### Request Header
 要求なし
