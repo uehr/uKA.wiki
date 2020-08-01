@@ -3,10 +3,8 @@
 ## 概要
 ログインユーザの予測ヒット履歴を取得
 
-## Request Header
-~~~
-Authorization: Bearer {{access_token}}
-~~~
+## Require Auth
+○
 
 ## Request Body
 |キー|型|必須|概要|メモ|
@@ -40,8 +38,8 @@ Authorization: Bearer {{access_token}}
 ## 概要
 任意のユーザのポイント獲得履歴を取得
 
-## Request Header
-要求なし
+## Require Auth
+✖︎
 
 ## Request Body
 |キー|型|必須|概要|メモ|
