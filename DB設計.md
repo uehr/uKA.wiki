@@ -1,3 +1,3 @@
-- [[HitLog]]
-- [[Trend]]
-- [[PredictWord]]
+- [[HitLogTBL]]
+- [[TrendTBL]]
+- [[PredictTBL]]
