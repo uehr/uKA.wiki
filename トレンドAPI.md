@@ -7,8 +7,6 @@ Twitterトレンド取得API
 ~~~
 
 ## Request: GET
-
-## Request: GET
 #### Request Header
 要求なし
 
