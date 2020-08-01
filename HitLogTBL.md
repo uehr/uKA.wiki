@@ -7,5 +7,5 @@
 |rank|int|○|ヒット時のトレンド順位||
 |word|varchar(280)|○|ヒットした予測ワード||
 |date|datetime|○|ヒット時の日時||
-|created_at|datetime|○|||
-|updated_at|datetime|○|||
+|createdAt|datetime|○|||
+|updatedAt|datetime|○|||
