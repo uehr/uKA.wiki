@@ -13,3 +13,4 @@ spring-socialプラグイン用TBL
 |secret|varchar(255)|✖︎|シークレットトークン||
 |refreshToken|varchar(255)|✖︎|リフレッシュトークン||
 |expireTime|bigint|✖︎|失効時間||
+|joinRanking|boolean|○|ランキングへの参加||
