@@ -22,6 +22,6 @@ Welcome to the uKA wiki!
 - [ワイヤフレーム](https://xd.adobe.com/view/2c9ba013-534e-475c-a1f4-080d7929a6ae-79c8)
 - [[DB設計]]
 - API仕様（OpenAPI） 
-※wikiにあるAPI仕様は古い情報となります
 [ステージング](https://uka-api.s3-ap-northeast-1.amazonaws.com/document-staging.html)  
-[プロダクション](https://uka-api.s3-ap-northeast-1.amazonaws.com/document-production.html)
+[プロダクション](https://uka-api.s3-ap-northeast-1.amazonaws.com/document-production.html)  
+※wikiにあるAPI仕様は古い情報となります
